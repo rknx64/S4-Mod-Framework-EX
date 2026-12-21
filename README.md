@@ -13,3 +13,12 @@ Below is some examples the framework is designed to support:
 
 This framework relies a specific branch of the following S4 Server Emulators to run:
 - [Netsphere Pirates Season 1 Extended - Custom game modes branch](https://github.com/shanzenos/NetSphere-Pirates-Season-1-Extended/tree/custom-gamemodes)
+
+This system is built to be modular, with the main loader containing an API for building additional plugins. Plugins a user wants to run are stored within the folder of the same name in the client. Plugins must be validated based off what's added on the server-side plugin list. 
+
+Some example plugins/mods are included in this project, such as:
+- Client Logger (Detailed client & plugin logging)
+- Gun Game (New gamemode)
+- Bot Match Support (Added bot match support to all base game modes & gun game)
+
+You can build new plugins for the system by referencing these and the example plugins in the project, and submit new plugins via PR.
